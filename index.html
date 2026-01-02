@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 1 (2026 1T) – Perseguidos, pero no olvidados | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo { background:#fff; border-left:5px solid #34495e; padding:15px; margin-bottom:20px; font-style:italic }
+    .boton, .sub-boton, .volver {
+      display:flex; align-items:center; gap:10px; width:100%; padding:15px; margin:10px 0; font-size:16px;
+      background:#3498db; color:#fff; border:none; border-radius:8px; cursor:pointer; text-align:left
+    }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{ display:none; padding:15px; background:#fff; border:2px solid #2980b9; border-radius:8px; margin-bottom:20px }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow } .dot-blue{ background:navy } .dot-green{ background:green } .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 1: Perseguidos, pero no olvidados – Guía Interactiva MEAC</h1>
+
+  <!-- Versículo de memoria (completo) -->
+  <div class="versiculo">
+    “¡Regocíjense en el Señor siempre! Repito: ¡Regocíjense!”<br/>
+    <strong>Filipenses 4:4</strong>
+  </div>
+
+  <!-- Inicio / Botones MEAC -->
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')"><span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón</button>
+    <button class="boton" onclick="mostrarSeccion('explora')"><span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra</button>
+    <button class="boton" onclick="mostrarSeccion('aplica')"><span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios</button>
+    <button class="boton" onclick="mostrarSeccion('crea')"><span class="color-dot dot-red"></span> CREA – Comparte y testifica</button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> ¿Qué te ayuda a “regocijarte en el Señor” cuando enfrentas oposición o injusticia?</p>
+    <p class="ejemplo">Ejemplo 1: “Recordar promesas concretas (Fil 4:4; Rom 8:28) y orar en voz baja.”</p>
+    <p class="ejemplo">Ejemplo 2: “Pensar en testimonios de personas que crecieron espiritualmente en la prueba.”</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> En cadena, cada uno dice en una palabra cómo ha visto a Dios obrar en momentos difíciles. Al final, el maestro resume en una frase de aliento.</p>
+    <p class="ejemplo">Ejemplo 1: “Protección… Paz… Esperanza… Oportunidad.”</p>
+    <p class="ejemplo">Ejemplo 2: “Fortaleza… Gozo… Testimonio… Unidad.”</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Efesios 3:1<br/>
+      <span class="desarrollo">Pablo se entiende a sí mismo como “prisionero de Cristo”, es decir, su situación está bajo la soberanía de Jesús y con propósito misionero.</span><br/>
+      2 Corintios 4:7–12<br/>
+      <span class="desarrollo">“Tesoros en vasos de barro”: la fragilidad humana destaca el poder de Dios; las pruebas no anulan, sino canalizan la vida de Jesús en nosotros.</span><br/>
+      Hechos 9:16<br/>
+      <span class="desarrollo">Desde su llamado, Pablo sabe que padecerá por el nombre de Cristo; el sufrimiento no es accidente, sino parte de su comisión.</span><br/>
+      Filemón 1:15–16 (con Col 4:9)<br/>
+      <span class="desarrollo">El evangelio transforma las relaciones: Onésimo ya no solo “siervo”, sino “hermano amado”; la fe redefine jerarquías sociales.</span><br/>
+      Filipenses 1:1–3<br/>
+      <span class="desarrollo">Aun preso, Pablo ora con gozo por la iglesia: la gratitud y la intercesión sostienen la misión en la adversidad.</span><br/>
+      Colosenses 1:1–2<br/>
+      <span class="desarrollo">“Santos y fieles”: identidad de pacto que fortalece a la iglesia frente a presiones culturales y falsas lealtades.</span>
+    </p>
+    <p class="nota">Sugerencia: lean 1–2 versículos por turno (lectura en voz alta, breve) y subrayen una palabra clave de cada pasaje.</p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>¿Cómo se entiende que Pablo sea “prisionero de Cristo” (Ef 3:1) y no de Roma? ¿Qué cambia en nuestra mirada del sufrimiento cuando lo vemos bajo la soberanía de Jesús?</li>
+      <p class="ejemplo">Ejemplo 1: “Mi situación no la define el sistema, sino el Señor que la usa con propósito.”</p>
+      <p class="ejemplo">Ejemplo 2: “Me ayuda a orar y discernir a quién servir incluso en la adversidad.”</p>
+
+      <li>Según 2 Corintios 4:7–12, ¿de qué manera la fragilidad humana puede mostrar el poder de Dios? Menciona un caso práctico en la iglesia.</li>
+      <p class="ejemplo">Ejemplo 1: “Una enfermedad produjo una red de cuidado y testimonio de fe.”</p>
+      <p class="ejemplo">Ejemplo 2: “Limitaciones económicas impulsaron creatividad misionera.”</p>
+
+      <li>Hechos 9:16 anticipa sufrimiento en la misión de Pablo. ¿Cómo puede prepararnos espiritualmente saber que seguir a Cristo incluye costo?</li>
+      <p class="ejemplo">Ejemplo 1: “Asumo oposición con mansedumbre en lugar de escándalo.”</p>
+      <p class="ejemplo">Ejemplo 2: “Planifico apoyos de oración y comunidad antes de los retos.”</p>
+
+      <li>¿Qué transformación relacional propone Filemón 1:15–16 (con Col 4:9) respecto a Onésimo? ¿Cómo aplica hoy en conflictos laborales o eclesiásticos?</li>
+      <p class="ejemplo">Ejemplo 1: “Veo al otro como hermano en Cristo, no solo por su rol o error pasado.”</p>
+      <p class="ejemplo">Ejemplo 2: “Busco restauración y dignidad por encima del castigo.”</p>
+
+      <li>Filipenses 1:1–3 y Colosenses 1:1–2 muestran gratitud e identidad en medio de presión. ¿Qué hábitos concretos sostienen el gozo (Fil 4:4) cuando hay oposición?</li>
+      <p class="ejemplo">Ejemplo 1: “Gracias diarias por la iglesia; interceder por nombres específicos.”</p>
+      <p class="ejemplo">Ejemplo 2: “Memorizar una promesa y compartirla con alguien cada día.”</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> Identifica un problema actual en tu vida (limitación, oposición o malentendido). ¿Cómo podrías verla como oportunidad misionera?</p>
+    <p class="ejemplo">Ejemplo 1: “En el trabajo, en vez de quejarme, ser intencional al escuchar y orar por un colega.”</p>
+    <p class="ejemplo">Ejemplo 2: “Transformar una convalecencia en ministerio de ánimo por mensajes bíblicos.”</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p><strong>Oración guiada:</strong> 1) Gracias por tu fidelidad en la prueba. 2) Entrego este ‘problema’. 3) Pido gozo para testificar como Pablo.</p>
+    <p class="ejemplo">Ejemplo 1: “Señor, en mi debilidad, muéstrate fuerte.”</p>
+    <p class="ejemplo">Ejemplo 2: “Dame amor para ver hermanos donde otros ven siervos.”</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p><strong>Desafío:</strong> Vive Filipenses 4:4 durante 7 días: registra a diario 1) motivo de gozo en Cristo y 2) un acto de servicio sencillo.</p>
+    <p class="ejemplo">Ejemplo 1: “Compartí un versículo con un amigo preso/enfermo.”</p>
+    <p class="ejemplo">Ejemplo 2: “Elegí responder con mansedumbre ante una crítica.”</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p><strong>Actividad:</strong> Construyan una “Declaración de Gozo en la Prueba” en una sola frase. El maestro la repite y todos responden con Filipenses 4:4.</p>
+    <p class="ejemplo">Ejemplo 1: “En toda prueba, Cristo es nuestro gozo y misión.”</p>
+    <p class="ejemplo">Ejemplo 2: “Somos vasos de barro; su poder brilla en nosotros.”</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){ ocultarTodo(); document.getElementById('inicio').style.display='none'; document.getElementById(id).style.display='block' }
+    function mostrarDetalle(id){ document.querySelectorAll('.sub-contenido').forEach(el=>el.style.display='none'); document.getElementById(id).style.display='block' }
+    function volverInicio(){ ocultarTodo(); document.getElementById('inicio').style.display='block' }
+    function ocultarTodo(){ document.querySelectorAll('.contenido, .sub-contenido').forEach(el=>el.style.display='none') }
+  </script>
+</body>
+</html>
